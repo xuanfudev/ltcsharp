@@ -1,0 +1,78 @@
+############################
+# Build output
+############################
+bin/
+obj/
+
+############################
+# Visual Studio
+############################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################
+# Rider / VS Code
+############################
+.idea/
+.vscode/
+
+############################
+# NuGet
+############################
+packages/
+*.nupkg
+*.snupkg
+
+############################
+# Publish / Deploy
+############################
+publish/
+*.publishsettings
+
+############################
+# Logs & temp files
+############################
+*.log
+*.tmp
+*.temp
+
+############################
+# OS files
+############################
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+############################
+# App settings (secrets)
+############################
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+
+############################
+# Local database files
+############################
+*.mdf
+*.ldf
+*.db
+*.sqlite
+
+############################
+# Test results
+############################
+TestResults/
+
+############################
+# Docker (nếu có)
+############################
+docker-compose.override.yml
+
+############################
+# Others
+############################
+*.cache
+*.pdb
